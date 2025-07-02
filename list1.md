@@ -111,3 +111,26 @@
 
 11. Отчёт по приложению:
 Со скринами, описывающими базовую работу программы
+
+Andible 
+```
+sudo apt update
+sudo apt install -y ansible
+```
+
+Zabbix 
+
+```
+wget https://repo.zabbix.com/zabbix/6.4/ubuntu/pool/main/z/zabbix-release/zabbix-release_6.4-1+ubuntu22.04_all.deb
+sudo dpkg -i zabbix-release_6.4-1+ubuntu22.04_all.deb
+sudo apt update
+sudo apt install -y zabbix-server-mysql zabbix-frontend-php zabbix-apache-conf zabbix-agent
+```
+
+Аналог hyper-v 
+
+```
+sudo apt install -y qemu-kvm libvirt-daemon-system libvirt-clients bridge-utils virt-manager
+sudo systemctl enable --now libvirtd
+sudo usermod -aG libvirt $USER
+```
